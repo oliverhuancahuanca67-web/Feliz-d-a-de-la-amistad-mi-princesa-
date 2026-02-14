@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti, princesa 💖</title>
+<style>
+body{
+  margin:0;
+  background:linear-gradient(to top,#ffe6f0,#fff);
+  font-family: 'Segoe UI', cursive;
+  overflow:hidden;
+  text-align:center;
+}
+
+h1{
+  margin-top:40px;
+  color:#d63384;
+  font-size:28px;
+  animation:fadeIn 3s ease-in-out;
+}
+
+.flowers{
+  position:relative;
+  height:300px;
+}
+
+.flower{
+  position:absolute;
+  bottom:-100px;
+  font-size:40px;
+  animation:grow 6s infinite;
+}
+
+@keyframes grow{
+  0%{bottom:-100px; opacity:0;}
+  50%{opacity:1;}
+  100%{bottom:250px; opacity:0;}
+}
+
+.carta{
+  display:none;
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  width:80%;
+  max-width:500px;
+  box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+button{
+  margin-top:20px;
+  padding:10px 20px;
+  border:none;
+  background:#ff4d6d;
+  color:white;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>
+Princesa hermosa 💕<br>
+Te quiero mucho 💖<br>
+Eres la razón de mi sonrisa cada día ✨
+</h1>
+
+<div class="flowers">
+  <div class="flower" style="left:10%">🌷</div>
+  <div class="flower" style="left:30%; animation-delay:2s;">🌷</div>
+  <div class="flower" style="left:50%; animation-delay:4s;">🌷</div>
+  <div class="flower" style="left:70%; animation-delay:1s;">🌷</div>
+  <div class="flower" style="left:90%; animation-delay:3s;">🌷</div>
+</div>
+
+<button onclick="mostrarCarta()">Abrir mi carta 💌</button>
+
+<div class="carta" id="carta">
+  <h2>Para ti, mi vida 💖</h2>
+  <p>
+  Princesa hermosa, mi vida…<br><br>
+  Desde que llegaste a mi mundo, todo tiene más color,
+  más luz y más sentido. 🌷✨<br><br>
+  Tu sonrisa ilumina mis días,
+  tu voz calma mis pensamientos,
+  y tu forma de ser hace que mi corazón lata más fuerte.<br><br>
+  Eres esa persona especial que sin darse cuenta
+  cambia mi estado de ánimo con solo un mensaje.<br><br>
+  Te quiero muchísimo,
+  más de lo que las palabras pueden explicar,
+  y siempre voy a desear que seas feliz,
+  porque verte sonreír es mi alegría más grande. 💕<br><br>
+  Con cariño infinito… 💌
+  </p>
+</div>
+
+<script>
+function mostrarCarta(){
+  document.getElementById("carta").style.display="block";
+}
+</script>
+
+</body>
+</html>
